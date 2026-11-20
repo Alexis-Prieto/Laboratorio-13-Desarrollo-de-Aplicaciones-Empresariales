@@ -38,11 +38,11 @@ class Cart:
     def from_state(cls, catalog, state):
         cart = cls(catalog)
         cart._qty = {sku: int(q) for sku, q in state.get("qty", {}).items() if sku in catalog}
-        cart._prices = {k: Decimal(v) for k, v in state.get("prices", {}).items() if k in cart._qty}
+        cart._prices = {sku: catalog[sku].price for sku in cart._qty}
         cart._coupons = list(state.get("coupons", []))
         return cart
 
-    def add(self, sku, qty=1, price=None):
+    def add(self, sku, qty=1):
         _check_qty(qty)
         product = self._catalog.get(sku)
         if product is None:
@@ -50,7 +50,7 @@ class Cart:
         if qty > product.stock:
             raise OutOfStock(f"{sku}: pides {qty} y quedan {product.stock}")
         self._qty[sku] = self._qty.get(sku, 0) + qty
-        self._prices[sku] = Decimal(str(price)) if price is not None else product.price
+        self._prices[sku] = product.price
 
     def remove(self, sku, qty=None):
         if sku not in self._qty:
@@ -70,7 +70,7 @@ class Cart:
 
     def lines(self):
         return [
-            Line(sku, self._catalog[sku].name, self._prices[sku], qty)
+            Line(sku, self._catalog[sku].name, self._catalog[sku].price, qty)
             for sku, qty in self._qty.items()
         ]
 
@@ -136,4 +136,4 @@ class Cart:
 def add_from_payload(cart, payload):
     if not isinstance(payload, dict) or not isinstance(payload.get("sku"), str):
         raise CartError("Falta el campo «sku»")
-    cart.add(payload["sku"], payload.get("qty", 1), payload.get("price"))
+    cart.add(payload["sku"], payload.get("qty", 1))
