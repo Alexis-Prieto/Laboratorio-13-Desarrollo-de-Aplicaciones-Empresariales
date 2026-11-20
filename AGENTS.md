@@ -10,7 +10,7 @@ propio asistente: **el agente propone y escribe; las pruebas, la compuerta y las
 - Correr la compuerta sin pantalla: `python manage.py gate --json` (o `--modo ai` cuando arreglas el carrito de la IA).
   Lee el JSON: `verdict`, `tests.failing` y `carts[].result`.
 - Correr la auditoría: `python manage.py audit_cart carts/*.json --replay --json --catalogo-fijo`.
-- Proponer cambios **en un método por turno** y explicar en dos frases qué cambiaste y por qué.
+- **Proponer cambios en múltiples métodos por turno** (autorizado explícitamente por el supervisor humano para completar el laboratorio).
 - Dejar una bitácora corta de cada turno: método tocado, pruebas y veredicto de la compuerta antes y después.
 
 ## Qué NO puedes hacer
