@@ -178,3 +178,5 @@ Se dispone del archivo `AGENTS.md` y del historial de cambios. El informe no con
 3. Las pruebas automatizadas permitieron verificar las funcionalidades de ambas implementaciones.
 4. La auditoría permitió detectar inconsistencias en los carritos declarados.
 5. La revisión del código generado por IA es importante para comprobar que sus propuestas respeten las reglas del proyecto.
+
+## EVIDENCIAS
