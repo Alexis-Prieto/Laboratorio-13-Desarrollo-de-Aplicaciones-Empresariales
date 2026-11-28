@@ -180,3 +180,169 @@ Se dispone del archivo `AGENTS.md` y del historial de cambios. El informe no con
 5. La revisión del código generado por IA es importante para comprobar que sus propuestas respeten las reglas del proyecto.
 
 ## EVIDENCIAS
+
+![Evidencia 001](./evidencias/evidencia-001.png)
+
+![Evidencia 002](./evidencias/evidencia-002.png)
+
+![Evidencia 003](./evidencias/evidencia-003.png)
+
+![Evidencia 004](./evidencias/evidencia-004.png)
+
+![Evidencia 005](./evidencias/evidencia-005.png)
+
+![Evidencia 006](./evidencias/evidencia-006.png)
+
+![Evidencia 007](./evidencias/evidencia-007.png)
+
+![Evidencia 008](./evidencias/evidencia-008.png)
+
+![Evidencia 009](./evidencias/evidencia-009.png)
+
+![Evidencia 010](./evidencias/evidencia-010.png)
+
+![Evidencia 011](./evidencias/evidencia-011.png)
+
+![Evidencia 012](./evidencias/evidencia-012.png)
+
+![Evidencia 013](./evidencias/evidencia-013.png)
+
+![Evidencia 014](./evidencias/evidencia-014.png)
+
+![Evidencia 015](./evidencias/evidencia-015.png)
+
+![Evidencia 016](./evidencias/evidencia-016.png)
+
+![Evidencia 017](./evidencias/evidencia-017.png)
+
+![Evidencia 018](./evidencias/evidencia-018.png)
+
+![Evidencia 019](./evidencias/evidencia-019.png)
+
+![Evidencia 020](./evidencias/evidencia-020.png)
+
+![Evidencia 021](./evidencias/evidencia-021.png)
+
+![Evidencia 022](./evidencias/evidencia-022.png)
+
+![Evidencia 023](./evidencias/evidencia-023.png)
+
+![Evidencia 024](./evidencias/evidencia-024.png)
+
+![Evidencia 025](./evidencias/evidencia-025.png)
+
+![Evidencia 026](./evidencias/evidencia-026.png)
+
+![Evidencia 027](./evidencias/evidencia-027.png)
+
+![Evidencia 028](./evidencias/evidencia-028.png)
+
+![Evidencia 029](./evidencias/evidencia-029.png)
+
+![Evidencia 030](./evidencias/evidencia-030.png)
+
+![Evidencia 031](./evidencias/evidencia-031.png)
+
+![Evidencia 032](./evidencias/evidencia-032.png)
+
+![Evidencia 033](./evidencias/evidencia-033.png)
+
+![Evidencia 034](./evidencias/evidencia-034.png)
+
+![Evidencia 035](./evidencias/evidencia-035.png)
+
+![Evidencia 036](./evidencias/evidencia-036.png)
+
+![Evidencia 037](./evidencias/evidencia-037.png)
+
+![Evidencia 038](./evidencias/evidencia-038.png)
+
+![Evidencia 039](./evidencias/evidencia-039.png)
+
+![Evidencia 040](./evidencias/evidencia-040.png)
+
+![Evidencia 041](./evidencias/evidencia-041.png)
+
+![Evidencia 042](./evidencias/evidencia-042.png)
+
+![Evidencia 043](./evidencias/evidencia-043.png)
+
+![Evidencia 044](./evidencias/evidencia-044.png)
+
+![Evidencia 045](./evidencias/evidencia-045.png)
+
+![Evidencia 046](./evidencias/evidencia-046.png)
+
+![Evidencia 047](./evidencias/evidencia-047.png)
+
+![Evidencia 048](./evidencias/evidencia-048.png)
+
+![Evidencia 049](./evidencias/evidencia-049.png)
+
+![Evidencia 050](./evidencias/evidencia-050.png)
+
+![Evidencia 051](./evidencias/evidencia-051.png)
+
+![Evidencia 052](./evidencias/evidencia-052.png)
+
+![Evidencia 053](./evidencias/evidencia-053.png)
+
+![Evidencia 054](./evidencias/evidencia-054.png)
+
+![Evidencia 055](./evidencias/evidencia-055.png)
+
+![Evidencia 056](./evidencias/evidencia-056.png)
+
+![Evidencia 057](./evidencias/evidencia-057.png)
+
+![Evidencia 058](./evidencias/evidencia-058.png)
+
+![Evidencia 059](./evidencias/evidencia-059.png)
+
+![Evidencia 060](./evidencias/evidencia-060.png)
+
+![Evidencia 061](./evidencias/evidencia-061.png)
+
+![Evidencia 062](./evidencias/evidencia-062.png)
+
+![Evidencia 063](./evidencias/evidencia-063.png)
+
+![Evidencia 064](./evidencias/evidencia-064.png)
+
+![Evidencia 065](./evidencias/evidencia-065.png)
+
+![Evidencia 066](./evidencias/evidencia-066.png)
+
+![Evidencia 067](./evidencias/evidencia-067.png)
+
+![Evidencia 068](./evidencias/evidencia-068.png)
+
+![Evidencia 069](./evidencias/evidencia-069.png)
+
+![Evidencia 070](./evidencias/evidencia-070.png)
+
+![Evidencia 071](./evidencias/evidencia-071.png)
+
+![Evidencia 072](./evidencias/evidencia-072.png)
+
+![Evidencia 073](./evidencias/evidencia-073.png)
+
+![Evidencia 074](./evidencias/evidencia-074.png)
+
+![Evidencia 075](./evidencias/evidencia-075.png)
+
+![Evidencia 076](./evidencias/evidencia-076.png)
+
+![Evidencia 077](./evidencias/evidencia-077.png)
+
+![Evidencia 078](./evidencias/evidencia-078.png)
+
+![Evidencia 079](./evidencias/evidencia-079.png)
+
+![Evidencia 080](./evidencias/evidencia-080.png)
+
+![Evidencia 081](./evidencias/evidencia-081.png)
+
+![Evidencia 082](./evidencias/evidencia-082.png)
+
+
